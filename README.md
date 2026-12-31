@@ -1,6 +1,6 @@
-![Rasty49 — computational physics and software. Three Langmuir isotherms approach saturation as pressure increases.](https://raw.githubusercontent.com/rasty49/rasty49/main/assets/profile-header.svg)
+![Rasty49 — computational physics. Three Langmuir isotherms approach saturation as pressure increases.](https://raw.githubusercontent.com/rasty49/rasty49/main/assets/profile-header.svg)
 
-I build tools for problems I run into myself. Webmail MCP started when I wanted to use my university inbox from ChatGPT, and Studio Pencil2D MCP when I wanted help with the repetitive parts of animating.
+I like visualizing problems from another point of view.
 
 ### Selected projects
 
